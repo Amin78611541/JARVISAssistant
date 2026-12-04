@@ -1,4 +1,4 @@
-# JARVIS — Personal AI Assistant for Android
+ج# JARVIS — Personal AI Assistant for Android
 
 A real, native Android app (Kotlin + Jetpack Compose) — not a WebView wrapper.
 Dark, glassmorphic UI with a glowing AI orb, voice in/out, a safe whitelist-only
