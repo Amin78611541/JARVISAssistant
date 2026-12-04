@@ -245,3 +245,4 @@ indicators and market-structure (trend/volatility) context — see docs/QUOTEX_A
 
 ## DEMO / PAPER Trading Core
 See [DEMO_TRADING.md](DEMO_TRADING.md): autonomous *simulated* trading engine, risk manager, backtester, analytics and dashboard (Home -> long-press core -> DEMO).
+Build test
